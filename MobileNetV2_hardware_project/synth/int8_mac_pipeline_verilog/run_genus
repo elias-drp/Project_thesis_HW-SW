@@ -1,0 +1,13 @@
+mkdir -p out
+mkdir -p out/genus_logs
+cd out
+
+genus -batch -f ../synth.tcl -log genus_logs/genus.log
+genus_status=$?
+
+# Genus may leave command transcripts in its working directory. Move them
+# only after Genus exits so the active run is never disturbed.
+find . -maxdepth 1 -type f -name 'genus.cmd*' -exec mv -t genus_logs {} +
+cd ..
+
+exit $genus_status

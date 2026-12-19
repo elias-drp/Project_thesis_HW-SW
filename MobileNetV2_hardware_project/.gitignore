@@ -1,0 +1,23 @@
+# Genus 
+genus.cmd*
+genus.log*
+
+# Innovus
+innovus.cmd*
+innovus.log*
+
+# Xcelium 
+xrun.history
+xrun.log
+xcelium.d/
+run.lnx8664*.d/
+env.d/
+debug_logs/
+
+# Build and simulation output
+**/work/
+**/out/
+**/fv/
+**/*.vcd
+xrun.key
+**/.rs_*.tstamp

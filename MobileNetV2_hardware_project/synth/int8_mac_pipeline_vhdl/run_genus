@@ -1,0 +1,4 @@
+mkdir -p out
+cd out
+genus -lic_stack 200 -lic_startup Virtuoso_Digital_Implem -batch -f ../synth.tcl -log genus.log
+cd ..

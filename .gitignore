@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+
+# CIFAR-100 is not stored in the repository, see MobileNetV2_software_project/README.md
+MobileNetV2_software_project/data/cifar-100-python/
+MobileNetV2_software_project/data/*.tar.gz

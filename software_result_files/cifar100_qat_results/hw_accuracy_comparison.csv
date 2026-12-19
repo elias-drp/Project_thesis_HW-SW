@@ -1,0 +1,5 @@
+model,top_1,top_5,samples,top_1_before_qat
+FP32,0.743,0.9304,10000,
+INT8 hardware-faithful,0.7369,0.9239,10000,0.7436
+PoT 0-7 hardware-faithful,0.7134,0.9201,10000,0.0761
+PoT 0-15 hardware-faithful,0.7209,0.9251,10000,0.0739

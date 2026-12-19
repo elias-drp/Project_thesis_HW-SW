@@ -1,0 +1,5 @@
+model,fake-quant top-1 (%),fake-quant top-5 (%),integer-only top-1 (%),integer-only top-5 (%),integer-only images
+FP32,74.3,93.04,,,
+INT8 hardware-faithful,73.69,92.39,73.72,92.35,10000.0
+PoT 0-7 hardware-faithful,71.34,92.01,71.34,92.01,10000.0
+PoT 0-15 hardware-faithful,72.09,92.51,72.09,92.51,10000.0

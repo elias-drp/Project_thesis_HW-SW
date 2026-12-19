@@ -1,0 +1,4 @@
+,"accumulator, observed (bits)","accumulator, worst case (bits)",layer with the widest worst case,widest bias (bits),largest requant shift
+hw_int8,22,24,blocks.14.project,22,
+hw_pot_0_7,22,24,fc,22,18
+hw_pot_0_15,30,31,blocks.10.project,30,26
